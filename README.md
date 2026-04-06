@@ -1,52 +1,54 @@
 # LUIS ALFREDO MEDRANO CABALLERO - :D
 
-### Desarrollador Full-Stack en Formación | Abogado | Riwi Coder | Administracción Pública
+### Full-Stack Developer in Training | Lawyer | Riwi Coder | Public Administration
 
-Soy un profesional del Derecho en busca de cambinarlo con el mundo del desarrollo de software. Actualmente, me formo como Coder en Riwi, donde estoy adquiriendo habilidades técnicas para construir soluciones digitales innovadoras. Mi perfil combina el rigor analítico de las ciencias jurídicas con la capacidad técnica para resolver problemas mediante el código.
-
----
-
-## Formación y Trayectoria
-
-* **Riwi Coder** – Desarrollo Full-Stack (En formación actual)
-* **Administración Pública** – ESAP (Estudiante)
-* **Derecho** – Universidad del Atlántico (Egresado)
+I am a legal professional seeking to combine my legal career with the world of software development. Currently, I am training as a Coder at Riwi, where I am acquiring technical skills to build innovative digital solutions. My profile combines the analytical rigor of legal sciences with the technical ability to solve problems through code.
 
 ---
 
-## Enfoque y Proyectos
+## Education and Experience
 
-Mi formación actual en Riwi me permite abordar el desarrollo desde una perspectiva integral. Aunque tengo una fuerte inclinación hacia la **automatización de procesos y la gestión legal**, mi objetivo es desarrollar software versátil que sea aplicable a cualquier industria que requiera eficiencia y escalabilidad.
-
-### Proyecto en curso:
-* **Automatización de procesos:** Desarrollo de herramientas para la optimización de flujos de trabajo técnicos y administrativos, buscando reducir la carga operativa y mejorar la precisión en la gestión de datos.
+* **Riwi Coder** – Full-Stack Development (Currently in training)
+* **Public Administration** – ESAP (Student)
+* **Law** – Universidad del Atlántico (Graduate)
 
 ---
 
-## Stack Tecnológico
+## Focus and Projects
 
-### Lenguajes y Desarrollo
-* Python (Enfoque en lógica y automatización)
+My current training at Riwi allows me to approach development from a holistic perspective. Although I have a strong inclination towards **process automation and legal management**, my goal is to develop versatile software applicable to any industry requiring efficiency and scalability.
+
+### Current Project:
+* **Process Automation:** Development of tools to optimize technical and administrative workflows, aiming to reduce operational workload and improve data management accuracy.
+
+---
+
+## Technology Stack
+
+### Languages ​​and Development
+* Python (Focus on logic and automation)
 * HTML5 / CSS3
 
-### Herramientas y Entorno
-* Git y GitHub (Control de versiones)
-* Entornos Linux
-* Resolución lógica de problemas y algoritmos
+### Tools and Environment
+* Git and GitHub (Version control)
+* Linux environments
+* Logical problem-solving and algorithms
 
 ---
 
-## Aptitudes
+## Skills
 
-* **Versatilidad:** Capacidad para aprender y adaptarme a nuevos lenguajes y frameworks rápidamente.
-* **Pensamiento Crítico:** Capacidad de análisis derivada de mi experiencia en Derecho y Administración Pública.
-* **Orientación a Resultados:** Enfoque en crear soluciones que generen un impacto real en la eficiencia operativa.
+* **Versatility:** Ability to learn and adapt to new languages ​​and frameworks quickly.
+
+* **Critical Thinking:** Analytical skills derived from my experience in Law and Public Administration.
+
+* **Results-Oriented:** Focus on creating solutions that generate a real impact on operational efficiency.
 
 ---
 
-## Contacto
-* **Ubicación:** Barranquilla, Colombia
-* **Número:** +57 3046050600
+## Contact
+* **Location:** Barranquilla, Colombia
+* **Phone:** +57 3046050600
 ---
 
-"Evolucionando a través del código y la lógica."
+"Evolving through code and logic."
